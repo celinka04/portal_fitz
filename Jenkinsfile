@@ -73,7 +73,7 @@ dane = {
 }
 with open("paczka_test/strona/version.json", "w", encoding="utf-8") as f:
     json.dump(dane, f, indent=2, ensure_ascii=False)
-    f.write("\n")
+    f.write(chr(10))
 PYEOF
 
                     cat paczka_test/strona/version.json
